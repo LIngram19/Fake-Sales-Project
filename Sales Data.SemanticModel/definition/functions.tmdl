@@ -1,0 +1,10 @@
+function fn_MoM =
+		(MeasureToCalculate : MEASUREREF) =>
+		    VAR PreviousVal = CALCULATE(MeasureToCalculate, PREVIOUSMONTH('Calendar'[Date]))
+		    VAR CurrentVal = CALCULATE(MeasureToCalculate, DATESMTD('Calendar'[Date]))
+		
+		RETURN
+		
+		    DIVIDE(CurrentVal-PreviousVal, PreviousVal)
+	lineageTag: 3751a1f0-582d-4a07-8186-43171a0f250f
+

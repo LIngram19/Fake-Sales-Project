@@ -1,0 +1,44 @@
+table 'Measure Table'
+	lineageTag: 0326aed4-c3a3-47ff-abb1-b74a35caca12
+
+	measure 'Total Gross Sales' = SUMX('Sales Data', 'Sales Data'[Amount])
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: a563bbed-f618-4f6e-964f-23816f0a7935
+
+	measure 'Total Completed Sales' = CALCULATE([Total Gross Sales], 'Sales Data'[Clean Status] = "Completed")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 51b89755-8a1d-4f65-98a6-ebe0ff679f24
+
+	measure 'Completed Sales Change % MoM' = fn_MoM([Total Completed Sales])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a2bc5737-ac52-4f29-bf7c-5d22b3beb1cf
+
+	measure 'Total Sales Change MoM' = fn_MoM('Measure Table'[Total Gross Sales])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 0396a6ea-e7d9-42e8-a54f-d10a8ad96d5b
+
+	measure 'Top 3 No-Date Categories Per Year' =
+			
+			
+			VAR CurrentYear = SELECTEDVALUE('Category Sales Missing Date Within Each Year'[Year From Sheet])
+			VAR CurrentCategory = SELECTEDVALUE('Category Sales Missing Date Within Each Year'[Cleaned Category])
+			VAR ReturnedRank =
+			    CALCULATE(MAX('Category Sales Missing Date Within Each Year'[Annual Category Sales Ranking]), 'Category Sales Missing Date Within Each Year'[Year From Sheet] = CurrentYear, 'Category Sales Missing Date Within Each Year'[Cleaned Category] = CurrentCategory)
+			RETURN
+			
+			IF(ReturnedRank <= 3, 1, 0)
+		formatString: 0
+		lineageTag: 22944e18-09a2-495d-8bb9-a42518456e2b
+
+	partition 'Measure Table' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

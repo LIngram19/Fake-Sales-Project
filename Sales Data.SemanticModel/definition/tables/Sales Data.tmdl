@@ -1,0 +1,229 @@
+table 'Sales Data'
+	lineageTag: c5013045-28fe-4244-9aef-456b67256900
+
+	column 'Unique Transaction ID'
+		dataType: string
+		lineageTag: 40f3df35-0ef2-4dfa-ba43-f03b733ef14a
+		summarizeBy: none
+		sourceColumn: Unique Transaction ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerName
+		dataType: string
+		lineageTag: 8f5348ba-e0d9-460e-b063-78646aff99de
+		summarizeBy: none
+		sourceColumn: CustomerName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Email
+		dataType: string
+		lineageTag: 95b24e26-541b-49c5-b21d-790cba8a4723
+		summarizeBy: none
+		sourceColumn: Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column Phone
+		dataType: string
+		lineageTag: 89ecb4e5-d803-4308-be5f-b78136bcb49a
+		summarizeBy: none
+		sourceColumn: Phone
+
+		annotation SummarizationSetBy = Automatic
+
+	column State
+		dataType: string
+		lineageTag: 07aabbf7-5f83-4c39-a7b9-8729e641ea44
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e391cc56-1016-4b1a-86f1-4440d0727e5a
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Amount
+		dataType: double
+		lineageTag: a395c959-d192-4406-b0a7-b4030a7182cb
+		summarizeBy: sum
+		sourceColumn: Amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Category
+		dataType: string
+		lineageTag: b7691e83-3839-4b11-be0d-380ac01254bc
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Notes
+		dataType: string
+		lineageTag: cb6162f4-c41d-483f-833e-8d9fcea2000e
+		summarizeBy: none
+		sourceColumn: Notes
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: a73e5c1a-6b2a-4c1b-bf1c-8a26dec4e894
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductCode
+		dataType: string
+		lineageTag: 72a25bcf-719a-4f07-8b11-c6b9c1795627
+		summarizeBy: none
+		sourceColumn: ProductCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 150c01fa-81db-4a35-8e0f-24a99ce832eb
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Valid Email'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 23624126-876e-4df7-90c0-ff583257a828
+		summarizeBy: none
+		sourceColumn: Valid Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Clean Status'
+		dataType: string
+		lineageTag: 6073dd0f-cbd3-43b2-b177-4085113b990a
+		summarizeBy: none
+		sourceColumn: Clean Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Status Group' = ```
+			
+			
+			    SWITCH('Sales Data'[Clean Status],
+			        "Refunded", "No Sale",
+			        "Returned", "No Sale",
+			        "Cancelled", "No Sale",
+			        "Failed", "No Sale",
+			        "Failed", "No Sale",
+			        "Pending", "In Process",
+			        "Back-Ordered", "In Process",
+			        "On Hold", "In Process",
+			        "On Hold", "In Process",
+			        "Processing", "In Process",
+			        "Completed", "Completed",
+			        "Shipped", "Completed",
+			        "Unknown"
+			        )
+			```
+		lineageTag: 9a76a84e-f03e-4b6f-af23-f23f75ce8290
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Year From Sheet' = VALUE(LEFT('Sales Data'[Unique Transaction ID], 4))
+		formatString: 0
+		lineageTag: 85cff688-ec55-49cf-b4e5-6d165345b379
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cleaned Category' = ```
+			
+			    VAR TextStart = LEFT('Sales Data'[Category],1)
+			    VAR LongerTextStart = LEFT('Sales Data'[Category], 2)
+			
+			    RETURN
+			
+			    SWITCH(TRUE(),
+			            TextStart = "A", "Automotive",
+			            LongerTextStart = "Be", "Beauty",
+			            LongerTextStart = "Bo", "Books",
+			            TextStart = "C", "Clothing",
+			            TextStart = "E", "Electronics",
+			            TextStart = "P", "Pet Supplies",
+			            TextStart = "S", "Sports",
+			            TextStart = "G", "Grocery",
+			            TextStart = "J", "Jewelry",
+			            LongerTextStart = "Of", "Office",
+			            LongerTextStart = "He", "Health",
+			            LongerTextStart = "Mu", "Music",
+			            LongerTextStart = "Ho", "Home & Garden",
+			            LongerTextStart = "To", "Tools",
+			            TextStart = "T", "Toys",
+			            
+			            
+			            
+			            "Unknown")
+			
+			```
+		lineageTag: f781e239-b7ff-4c27-90c2-ca05f4380c61
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Sales Data' = m
+		mode: import
+		source = ```
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\Logan\Downloads\Power_Query_Practice_Data.xlsx"), null, true),
+				    #"Removed Other Columns" = Table.SelectColumns(Source,{"Name","Data"}),
+				    #"Invoked Custom Function" = Table.AddColumn(#"Removed Other Columns", "Clean Sheets", each #"Sales Sheet Cleaner"([Data])),
+				    #"Removed Columns" = Table.RemoveColumns(#"Invoked Custom Function",{"Data"}),
+				    #"Expanded Clean Sheets" = Table.ExpandTableColumn(#"Removed Columns", "Clean Sheets", {"TransactionID", "CustomerName", "Email", "Phone", "State", "Date", "Amount", "Category", "Notes", "Status", "ProductCode", "Quantity", "Valid Email"}, {"TransactionID", "CustomerName", "Email", "Phone", "State", "Date", "Amount", "Category", "Notes", "Status", "ProductCode", "Quantity", "Valid Email"}),
+				    #"Merged Columns" = Table.CombineColumns(#"Expanded Clean Sheets",{"Name", "TransactionID"},Combiner.CombineTextByDelimiter("-", QuoteStyle.None),"Unique Transaction ID"),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Merged Columns",{{"Unique Transaction ID", type text}, {"CustomerName", type text}, {"Email", type text}, {"Phone", type text}, {"State", type text}, {"Date", type date}, {"Amount", type number}, {"Category", type text}, {"Notes", type text}, {"Status", type text}, {"ProductCode", type text}, {"Quantity", Int64.Type}, {"Valid Email", type logical}}),
+				    // Could also create a table using the starting texts and then map in the data model. Would improve performance and be easier to maintain
+				    #"Cleaned Statuses" = Table.AddColumn(#"Changed Type", "Clean Status", each if Text.StartsWith([Status], "Comp",Comparer.OrdinalIgnoreCase) then "Completed" else 
+				
+				if Text.StartsWith([Status], "Can", Comparer.OrdinalIgnoreCase) then "Cancelled" else 
+				
+				if Text.StartsWith([Status], "Back",Comparer.OrdinalIgnoreCase) then "Back-Ordered" else 
+				
+				if Text.StartsWith([Status], "Fail",Comparer.OrdinalIgnoreCase) then "Failed" else
+				
+				if Text.StartsWith([Status], "On",Comparer.OrdinalIgnoreCase) then "On-Hold" else
+				
+				if Text.StartsWith([Status], "Pen",Comparer.OrdinalIgnoreCase) then "Pending" else
+				
+				if Text.StartsWith([Status], "Ref",Comparer.OrdinalIgnoreCase) then "Refunded" else
+				
+				if Text.StartsWith([Status], "Ret",Comparer.OrdinalIgnoreCase) then "Returned" else
+				
+				if Text.StartsWith([Status], "Pro",Comparer.OrdinalIgnoreCase) then "Processing" else
+				
+				if Text.StartsWith([Status], "Ship",Comparer.OrdinalIgnoreCase) then "Shipped" else
+				
+				"Unknown"),
+				    #"Replaced Errors" = Table.ReplaceErrorValues(#"Cleaned Statuses", {{"Clean Status", "Unknown"}})
+				in
+				    #"Replaced Errors"
+				```
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

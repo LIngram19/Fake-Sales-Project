@@ -1,0 +1,369 @@
+ProductCode,ProductName,Category,Subcategory,UnitPrice,Status,Description
+P80,Steel Mounting Bracket,Parts,Hardware,42.99,Active,Durable steel bracket used for general mounting applications.
+P19,Hex Bolt Set 6mm,Parts,Hardware,18.49,Active,Standard 6mm bolt set suitable for common assembly tasks.
+A84,Canvas Utility Apron,Apparel,Accessories,27.50,Active,Lightweight canvas apron designed for workshop or general use.
+S76,On‑Site Support Service,Services,Support,95.00,Active,Standard on‑site support visit for basic troubleshooting needs.
+P76,Aluminum Spacer Ring,Parts,Hardware,33.25,Active,Precision‑cut spacer ring used in multi‑part assemblies.
+S15,Equipment Installation Service,Services,Installation,120.00,Active,Professional installation service for standard equipment setups.
+P22,Steel Washer Pack,Parts,Hardware,21.99,Active,General‑purpose steel washers for fastening and reinforcement.
+96,General Utility Clip,Misc,General,14.00,Active,Multi‑purpose clip suitable for storage and light fastening.
+P58,Threaded Rod 10mm,Parts,Hardware,29.99,Active,Sturdy threaded rod used for structural and mounting applications.
+I72,Digital Depth Gauge,Instruments,Measurement,64.50,Active,Digital gauge for measuring depth with reliable accuracy.
+I55,Precision Ruler 300mm,Instruments,Measurement,58.00,Active,High‑accuracy ruler designed for precise measurement tasks.
+P30,Flat Steel Plate,Parts,Hardware,19.99,Active,Flat steel plate used for reinforcement and general fabrication.
+P63,Reinforced Angle Bracket,Parts,Hardware,31.49,Active,Angle bracket designed for structural support in assemblies.
+P25,Steel Fastener Pack,Parts,Hardware,22.75,Active,General‑purpose fasteners suitable for multiple hardware uses.
+P10,Small Steel Hinge,Parts,Hardware,15.99,Active,Compact hinge used for lightweight doors and panels.
+P37,Mounting Clamp Set,Parts,Hardware,24.99,Active,Clamp set used for securing components during assembly.
+P83,Heavy‑Duty Support Bracket,Parts,Hardware,39.99,Active,Support bracket designed for medium‑duty mounting tasks.
+I59,Inspection Mirror Tool,Instruments,Optics,61.00,Active,Handheld mirror tool for inspecting hard‑to‑reach areas.
+I24,Optical Alignment Lens,Instruments,Optics,72.00,Active,Precision lens used for alignment and calibration tasks.
+P92,Steel Reinforcement Plate,Parts,Hardware,44.99,Active,Reinforcement plate used for structural support.
+76,General Storage Hook,Misc,General,12.00,Active,Metal hook suitable for storage and organization.
+P85,Heavy‑Duty Bolt Set,Parts,Hardware,41.50,Active,Bolt set designed for high‑strength fastening applications.
+P21,Steel Nut Pack,Parts,Hardware,20.99,Active,Standard steel nuts for general fastening needs.
+A47,Cotton Work Shirt,Apparel,Clothing,34.99,Active,Comfortable cotton shirt suitable for daily work environments.
+P20,Small Washer Set,Parts,Hardware,19.49,Active,Washer set used for light‑duty fastening tasks.
+A37,Canvas Tool Pouch,Apparel,Accessories,26.00,Active,Compact tool pouch designed for carrying small tools.
+P87,Steel Corner Bracket,Parts,Hardware,43.99,Active,Corner bracket used for reinforcing frame structures.
+P49,Threaded Bolt 8mm,Parts,Hardware,27.99,Active,8mm bolt used for medium‑duty fastening.
+15,General Utility Pad,Misc,General,10.00,Active,Soft utility pad suitable for cleaning or cushioning.
+S77,Premium Support Visit,Services,Support,99.00,Active,On‑site support visit for diagnostics and adjustments.
+A59,Lightweight Work Gloves,Apparel,Clothing,29.99,Active,Durable gloves designed for general work tasks.
+P29,Steel Spacer Set,Parts,Hardware,21.49,Active,Spacer set used for alignment in assemblies.
+S17,Advanced Installation Service,Services,Installation,130.00,Active,Installation service for complex equipment setups.
+I82,Optical Inspection Scope,Instruments,Optics,78.00,Active,Inspection scope used for detailed visual checks.
+P41,Flat Mounting Plate,Parts,Hardware,23.99,Active,Mounting plate used for securing components.
+A78,Softshell Work Jacket,Apparel,Clothing,32.99,Active,Lightweight jacket suitable for outdoor work.
+A80,Canvas Belt Pouch,Apparel,Accessories,28.50,Active,Small belt pouch for carrying tools or accessories.
+P84,Steel Support Rail,Parts,Hardware,40.99,Active,Support rail used for structural reinforcement.
+I63,Digital Angle Finder,Instruments,Measurement,63.00,Active,Tool for measuring angles with digital accuracy.
+I46,Optical Calibration Lens,Instruments,Optics,70.00,Active,Calibration lens used for precision alignment.
+P33,Hex Nut Set,Parts,Hardware,22.99,Active,Standard nut set for fastening applications.
+P77,Steel Mounting Rail,Parts,Hardware,35.99,Active,Mounting rail used for equipment installation.
+34,General Storage Bin,Misc,General,11.00,Active,Plastic bin suitable for organizing small items.
+A32,Canvas Carry Bag,Apparel,Accessories,25.99,Active,Durable carry bag for tools or accessories.
+S90,Technical Support Session,Services,Support,110.00,Active,Remote or on‑site support for troubleshooting.
+12,General Cleaning Cloth,Misc,General,9.00,Active,Soft cloth suitable for cleaning surfaces.
+P96,Heavy‑Duty Steel Plate,Parts,Hardware,46.99,Active,Steel plate designed for high‑load applications.
+I99,Precision Optical Viewer,Instruments,Optics,82.00,Active,Viewer used for detailed optical inspection.
+I73,Digital Measuring Gauge,Instruments,Measurement,65.00,Active,Electronic gauge for accurate measurement tasks.
+P35,Steel Clamp Set,Parts,Hardware,23.49,Active,Clamp set used for securing materials.
+P89,Reinforced Support Bracket,Parts,Hardware,42.49,Active,Bracket designed for heavy‑duty support.
+I58,Inspection Flashlight,Instruments,Measurement,59.00,Active,Bright flashlight used for inspection tasks.
+I85,Optical Field Scope,Instruments,Optics,79.00,Active,Scope used for field inspection and measurement.
+S70,Standard Support Visit,Services,Support,92.00,Active,Support visit for basic equipment checks.
+P52,Steel Bolt Pack,Parts,Hardware,28.49,Active,Bolt pack suitable for general fastening.
+P82,Mounting Plate Set,Parts,Hardware,38.99,Active,Plate set used for equipment mounting.
+S67,Maintenance Support Service,Services,Support,89.00,Active,Service visit for routine maintenance tasks.
+P48,Steel Threaded Stud,Parts,Hardware,27.49,Active,Threaded stud used for fastening and mounting.
+P78,Reinforced Mounting Clamp,Parts,Hardware,36.49,Active,Clamp designed for secure mounting.
+I84,Optical Inspection Lens,Instruments,Optics,77.00,Active,Lens used for close‑range inspection tasks.
+P73,Steel Bracket Set,Parts,Hardware,34.49,Active,Bracket set used for structural assembly.
+A87,Workwear Utility Vest,Apparel,Clothing,33.99,Active,Lightweight vest designed for carrying tools.
+I78,Digital Caliper 150mm,Instruments,Measurement,66.00,Active,Digital caliper for precision measurements.
+26,General Storage Box,Misc,General,10.50,Active,Small storage box for organizing items.
+P43,Steel Mounting Clip,Parts,Hardware,24.49,Active,Clip used for securing panels or components.
+A99,Canvas Shoulder Bag,Apparel,Accessories,30.99,Active,Durable shoulder bag for carrying tools or gear.
+P93,Heavy‑Duty Bolt Pack,Parts,Hardware,45.49,Active,Bolt pack designed for high‑strength fastening.
+I98,Optical Inspection Tool,Instruments,Optics,81.00,Active,Tool used for detailed optical inspection.
+P36,Steel Support Clamp,Parts,Hardware,23.75,Active,Clamp used for reinforcement and support.
+P99,Reinforced Steel Rail,Parts,Hardware,47.49,Active,Rail designed for structural mounting.
+P91,Steel Angle Plate,Parts,Hardware,44.49,Active,Angle plate used for precision alignment.
+S49,Premium Installation Service,Services,Installation,140.00,Active,Installation service for advanced equipment.
+P64,Steel Spacer Plate,Parts,Hardware,31.99,Active,Spacer plate used for alignment tasks.
+P86,Heavy‑Duty Mounting Plate,Parts,Hardware,41.99,Active,Mounting plate designed for heavy‑load applications.
+A91,Workwear Canvas Jacket,Apparel,Clothing,31.99,Active,Durable jacket suitable for outdoor work.
+P69,Steel Bolt Assembly,Parts,Hardware,33.99,Active,Bolt assembly used for fastening components.
+P42,Flat Support Plate,Parts,Hardware,24.25,Active,Support plate used for general mounting.
+S98,Advanced Support Session,Services,Support,118.00,Active,Support session for complex troubleshooting.
+I22,Optical Alignment Tool,Instruments,Optics,71.00,Active,Tool used for optical alignment tasks.
+I97,Digital Precision Gauge,Instruments,Measurement,80.00,Active,Precision gauge for accurate measurements.
+P66,Steel Mounting Stud,Parts,Hardware,32.49,Active,Stud used for mounting and fastening.
+I79,Digital Inspection Meter,Instruments,Measurement,67.00,Active,Electronic meter used for inspection tasks.
+S56,Equipment Setup Service,Services,Installation,125.00,Active,Setup service for new equipment installations.
+P24,Steel Washer Set,Parts,Hardware,21.75,Active,Washer set used for fastening applications.
+P54,Threaded Bolt Pack,Parts,Hardware,28.99,Active,Bolt pack suitable for general assembly.
+P17,Small Bolt Set,Parts,Hardware,18.99,Active,Bolt set used for light‑duty fastening.
+I38,Optical Viewing Lens,Instruments,Optics,69.00,Active,Lens used for visual inspection tasks.
+S69,Maintenance Visit,Services,Support,91.00,Active,Visit for routine equipment maintenance.
+I64,Digital Ruler 200mm,Instruments,Measurement,62.00,Active,Ruler used for precise linear measurements.
+49,General Utility Strap,Misc,General,13.00,Active,Strap suitable for securing or bundling items.
+I96,Optical Field Viewer,Instruments,Optics,80.00,Active,Viewer used for field inspection tasks.
+S79,Technical Support Visit,Services,Support,100.00,Active,Support visit for equipment diagnostics.
+P75,Steel Mounting Clamp,Parts,Hardware,35.49,Active,Clamp used for securing components.
+I31,Optical Inspection Mirror,Instruments,Optics,68.00,Active,Mirror used for inspecting tight spaces.
+P55,Steel Bolt Assembly,Parts,Hardware,29.49,Active,Bolt assembly used for fastening.
+P79,Reinforced Mounting Plate,Parts,Hardware,36.99,Active,Plate designed for structural mounting.
+P68,Steel Support Clamp,Parts,Hardware,32.99,Active,Clamp used for reinforcement tasks.
+P74,Steel Angle Bracket,Parts,Hardware,34.99,Active,Angle bracket used for structural assembly.
+P95,Heavy‑Duty Support Rail,Parts,Hardware,46.49,Active,Rail designed for heavy‑load support.
+61,General Utility Hook,Misc,General,14.50,Active,Hook suitable for storage or hanging items.
+I96,Optical Field Viewer,Instruments,Optics,80.00,Active,Viewer used for field inspection tasks.
+S79,Technical Support Visit,Services,Support,100.00,Active,Support visit for equipment diagnostics.
+P75,Steel Mounting Clamp,Parts,Hardware,35.49,Active,Clamp used for securing components.
+I31,Optical Inspection Mirror,Instruments,Optics,68.00,Active,Mirror used for inspecting tight spaces.
+P55,Steel Bolt Assembly,Parts,Hardware,29.49,Active,Bolt assembly used for fastening.
+P79,Reinforced Mounting Plate,Parts,Hardware,36.99,Active,Plate designed for structural mounting.
+P68,Steel Support Clamp,Parts,Hardware,32.99,Active,Clamp used for reinforcement tasks.
+P74,Steel Angle Bracket,Parts,Hardware,34.99,Active,Angle bracket used for structural assembly.
+P95,Heavy‑Duty Support Rail,Parts,Hardware,46.49,Active,Rail designed for heavy‑load support.
+61,General Utility Hook,Misc,General,14.50,Active,Hook suitable for storage or hanging items.
+S28,Installation Service Visit,Services,Installation,135.00,Active,Service visit for equipment installation.
+I92,Digital Inspection Gauge,Instruments,Measurement,76.00,Active,Gauge used for accurate inspection tasks.
+S78,Support Service Call,Services,Support,98.00,Active,Service call for troubleshooting and adjustments.
+I60,Precision Depth Ruler,Instruments,Measurement,60.00,Active,Ruler used for depth measurement tasks.
+I87,Optical Field Lens,Instruments,Optics,78.00,Active,Lens used for field inspection.
+P34,Steel Mounting Plate,Parts,Hardware,22.49,Active,Plate used for general mounting applications.
+A92,Workwear Canvas Shirt,Apparel,Clothing,32.49,Active,Durable shirt suitable for work environments.
+P12,Small Steel Bolt,Parts,Hardware,15.49,Active,Bolt used for light fastening tasks.
+I27,Optical Viewing Scope,Instruments,Optics,67.00,Active,Scope used for visual inspection.
+I93,Digital Precision Meter,Instruments,Measurement,77.00,Active,Meter used for accurate measurement tasks.
+S96,Advanced Support Visit,Services,Support,115.00,Active,Support visit for complex equipment issues.
+S29,Premium Installation Visit,Services,Installation,138.00,Active,Installation visit for advanced equipment.
+90,General Utility Container,Misc,General,16.00,Active,Container suitable for storage and organization.
+I91,Optical Inspection Viewer,Instruments,Optics,75.00,Active,Viewer used for close‑range inspection.
+S13,Standard Installation Visit,Services,Installation,128.00,Active,Installation visit for standard equipment.
+P31,Steel Washer Plate,Parts,Hardware,21.99,Active,Washer plate used for reinforcement.
+I43,Optical Calibration Tool,Instruments,Optics,70.00,Active,Tool used for optical calibration.
+A19,Cotton Utility Tee,Apparel,Clothing,24.99,Active,Comfortable cotton tee for general work use.
+S22,Equipment Setup Visit,Services,Installation,132.00,Active,Setup visit for new equipment.
+P26,Steel Spacer Plate,Parts,Hardware,21.25,Active,Spacer plate used for alignment.
+I13,Optical Alignment Mirror,Instruments,Optics,65.00,Active,Mirror used for alignment tasks.
+A33,Canvas Tool Roll,Apparel,Accessories,26.49,Active,Tool roll designed for organizing hand tools.
+P59,Threaded Steel Stud,Parts,Hardware,29.75,Active,Stud used for fastening and mounting.
+I23,Optical Viewing Lens,Instruments,Optics,66.00,Active,Lens used for inspection tasks.
+P44,Steel Support Clip,Parts,Hardware,24.75,Active,Clip used for securing components.
+S68,Maintenance Support Call,Services,Support,90.00,Active,Support call for routine maintenance.
+A52,Workwear Utility Pants,Apparel,Clothing,28.99,Active,Durable pants designed for work environments.
+A86,Softshell Utility Jacket,Apparel,Clothing,33.49,Active,Lightweight jacket for outdoor tasks.
+I70,Digital Ruler 150mm,Instruments,Measurement,64.00,Active,Ruler used for precise measurements.
+P50,Steel Bolt Set,Parts,Hardware,27.25,Active,Bolt set used for fastening applications.
+I68,Precision Depth Gauge,Instruments,Measurement,63.50,Active,Gauge used for depth measurement.
+P32,Steel Fastener Plate,Parts,Hardware,22.25,Active,Fastener plate used for assembly tasks.
+S37,Installation Service Call,Services,Installation,136.00,Active,Service call for equipment installation.
+45,General Utility Bracket,Misc,General,12.50,Active,Bracket suitable for general use.
+P51,Steel Bolt Pair,Parts,Hardware,27.75,Active,Bolt pair used for fastening.
+89,General Utility Strap,Misc,General,15.50,Active,Strap used for securing items.
+P40,Steel Support Plate,Parts,Hardware,23.75,Active,Support plate used for mounting.
+I56,Digital Measuring Stick,Instruments,Measurement,58.50,Active,Stick used for precise measurement.
+I71,Digital Angle Meter,Instruments,Measurement,64.75,Active,Meter used for angle measurement.
+P15,Small Fastener Set,Parts,Hardware,17.99,Active,Fastener set used for light assembly.
+A30,Canvas Tool Apron,Apparel,Accessories,25.49,Active,Apron designed for carrying tools.
+I44,Optical Inspection Lens,Instruments,Optics,69.50,Active,Lens used for inspection tasks.
+A18,Cotton Work Tee,Apparel,Clothing,24.49,Active,Soft cotton tee for daily work.
+I49,Digital Measuring Probe,Instruments,Measurement,57.50,Active,Probe used for measurement tasks.
+63,General Utility Clip,Misc,General,14.25,Active,Clip suitable for storage or fastening.
+I57,Precision Depth Meter,Instruments,Measurement,59.50,Active,Meter used for depth measurement.
+S63,Support Service Visit,Services,Support,88.00,Active,Visit for equipment support.
+A53,Workwear Utility Shirt,Apparel,Clothing,29.49,Active,Shirt designed for work environments.
+I62,Digital Measuring Gauge,Instruments,Measurement,62.00,Active,Gauge used for accurate measurements.
+S19,Installation Assistance Visit,Services,Installation,129.00,Active,Visit for installation assistance.
+S45,Support Evaluation Visit,Services,Support,102.00,Active,Visit for equipment evaluation.
+P61,Steel Bolt Kit,Parts,Hardware,28.99,Active,Kit containing bolts for general fastening.
+P53,Steel Washer Kit,Parts,Hardware,27.99,Active,Kit containing washers for assembly.
+P56,Threaded Steel Rod,Parts,Hardware,30.49,Active,Rod used for structural fastening.
+P70,Steel Support Clamp,Parts,Hardware,33.49,Active,Clamp used for reinforcement.
+P67,Steel Mounting Plate,Parts,Hardware,32.99,Active,Plate used for mounting applications.
+I74,Digital Inspection Gauge,Instruments,Measurement,68.00,Active,Gauge used for inspection tasks.
+P23,Steel Nut Set,Parts,Hardware,21.49,Active,Nut set used for fastening.
+I94,Optical Viewing Scope,Instruments,Optics,79.00,Active,Scope used for visual inspection.
+I65,Digital Ruler 300mm,Instruments,Measurement,62.50,Active,Ruler used for long‑range measurement.
+I86,Optical Inspection Viewer,Instruments,Optics,78.50,Active,Viewer used for inspection tasks.
+A73,Canvas Work Vest,Apparel,Clothing,31.99,Active,Vest designed for carrying tools.
+P88,Steel Support Rail,Parts,Hardware,41.99,Active,Rail used for structural support.
+P60,Threaded Bolt 12mm,Parts,Hardware,29.99,Active,12mm bolt used for fastening.
+P39,Steel Mounting Clip,Parts,Hardware,23.49,Active,Clip used for securing components.
+A95,Workwear Canvas Hoodie,Apparel,Clothing,34.49,Active,Durable hoodie for work environments.
+I77,Digital Precision Meter,Instruments,Measurement,67.50,Active,Meter used for accurate readings.
+I88,Optical Field Lens,Instruments,Optics,78.75,Active,Lens used for field inspection.
+A90,Softshell Utility Coat,Apparel,Clothing,32.99,Active,Coat designed for outdoor work.
+A79,Canvas Tool Bag,Apparel,Accessories,28.99,Active,Tool bag designed for carrying equipment.
+S51,Support Troubleshooting Visit,Services,Support,104.00,Active,Visit for troubleshooting equipment.
+I29,Optical Inspection Mirror,Instruments,Optics,66.00,Active,Mirror used for inspection tasks.
+I33,Optical Viewing Lens,Instruments,Optics,67.00,Active,Lens used for visual inspection.
+S57,Installation Review Visit,Services,Installation,126.00,Active,Visit for reviewing installation quality.
+I52,Digital Measuring Stick,Instruments,Measurement,58.25,Active,Stick used for measurement tasks.
+I54,Precision Depth Gauge,Instruments,Measurement,59.25,Active,Gauge used for depth measurement.
+S95,Advanced Support Call,Services,Support,117.00,Active,Call for advanced troubleshooting.
+P16,Small Steel Nut,Parts,Hardware,17.49,Active,Nut used for fastening tasks.
+87,General Utility Pad,Misc,General,15.00,Active,Pad used for cleaning or cushioning.
+S83,Support Evaluation Call,Services,Support,108.00,Active,Call for equipment evaluation.
+59,General Utility Strap,Misc,General,13.75,Active,Strap used for securing items.
+P97,Heavy‑Duty Steel Clamp,Parts,Hardware,47.25,Active,Clamp designed for heavy‑load applications.
+S16,Installation Assistance Call,Services,Installation,121.00,Active,Call for installation assistance.
+S30,Premium Installation Call,Services,Installation,139.00,Active,Call for advanced installation tasks.
+A69,Canvas Utility Jacket,Apparel,Clothing,30.99,Active,Jacket designed for work environments.
+S21,Equipment Setup Call,Services,Installation,131.00,Active,Call for equipment setup.
+I53,Digital Measuring Gauge,Instruments,Measurement,58.75,Active,Gauge used for accurate measurement.
+I66,Precision Angle Meter,Instruments,Measurement,63.75,Active,Meter used for angle measurement.
+A36,Canvas Tool Apron,Apparel,Accessories,26.25,Active,Apron designed for tool carrying.
+S60,Support Service Call,Services,Support,106.00,Active,Call for equipment support.
+51,General Utility Hook,Misc,General,12.75,Active,Hook used for storage or hanging.
+I12,Digital Pocket Gauge,Instruments,Measurement,56.00,Active,Compact digital gauge used for quick measurements.
+S20,Support Service Check,Services,Support,107.00,Active,Service check for basic equipment issues.
+A75,Canvas Work Hoodie,Apparel,Clothing,31.49,Active,Durable hoodie suitable for work environments.
+A38,Utility Tool Apron,Apparel,Accessories,26.75,Active,Apron designed for carrying small tools.
+71,General Utility Tray,Misc,General,15.25,Active,Tray suitable for organizing small items.
+I18,Precision Viewing Lens,Instruments,Optics,64.50,Active,Lens used for detailed inspection tasks.
+86,General Utility Pad,Misc,General,15.75,Active,Pad used for cleaning or cushioning.
+I37,Optical Inspection Scope,Instruments,Optics,68.50,Active,Scope used for visual inspection.
+A31,Canvas Utility Shirt,Apparel,Clothing,25.99,Active,Shirt designed for work environments.
+P90,Steel Support Plate,Parts,Hardware,44.25,Active,Plate used for structural support.
+A11,Cotton Work Tee,Apparel,Clothing,23.99,Active,Soft tee suitable for daily work.
+P65,Threaded Bolt 10mm,Parts,Hardware,30.49,Active,10mm bolt used for fastening.
+A46,Canvas Tool Vest,Apparel,Accessories,27.99,Active,Vest designed for carrying tools.
+A85,Softshell Utility Jacket,Apparel,Clothing,33.75,Active,Jacket suitable for outdoor work.
+P72,Steel Mounting Rail,Parts,Hardware,34.49,Active,Rail used for equipment mounting.
+85,General Utility Strap,Misc,General,15.50,Active,Strap used for securing items.
+I50,Digital Measuring Probe,Instruments,Measurement,57.75,Active,Probe used for measurement tasks.
+P45,Steel Support Clip,Parts,Hardware,24.99,Active,Clip used for securing components.
+P14,Small Steel Washer,Parts,Hardware,17.25,Active,Washer used for fastening tasks.
+S97,Advanced Installation Visit,Services,Installation,142.00,Active,Visit for advanced installation needs.
+I42,Optical Viewing Mirror,Instruments,Optics,69.25,Active,Mirror used for inspection tasks.
+A54,Canvas Utility Pants,Apparel,Clothing,29.25,Active,Pants designed for work environments.
+P13,Small Bolt Pair,Parts,Hardware,16.99,Active,Bolt pair used for light fastening.
+S48,Support Troubleshooting Call,Services,Support,103.00,Active,Call for troubleshooting equipment.
+P98,Heavy‑Duty Steel Clamp,Parts,Hardware,47.75,Active,Clamp designed for heavy‑load applications.
+32,General Utility Box,Misc,General,11.50,Active,Box suitable for storage or organization.
+I51,Digital Measuring Stick,Instruments,Measurement,58.00,Active,Stick used for precise measurement.
+41,General Utility Hook,Misc,General,12.25,Active,Hook used for storage or hanging.
+P57,Threaded Steel Rod,Parts,Hardware,30.25,Active,Rod used for structural fastening.
+I95,Optical Field Viewer,Instruments,Optics,80.50,Active,Viewer used for field inspection.
+I36,Optical Inspection Lens,Instruments,Optics,68.25,Active,Lens used for close‑range inspection.
+S38,Installation Review Call,Services,Installation,127.00,Active,Call for reviewing installation quality.
+S62,Support Evaluation Visit,Services,Support,109.00,Active,Visit for evaluating equipment condition.
+S55,Maintenance Review Visit,Services,Support,101.00,Active,Visit for reviewing maintenance needs.
+S31,Installation Service Visit,Services,Installation,134.00,Active,Visit for equipment installation.
+P11,Small Steel Nut,Parts,Hardware,16.49,Active,Nut used for fastening tasks.
+I67,Precision Angle Gauge,Instruments,Measurement,63.25,Active,Gauge used for angle measurement.
+I11,Optical Viewing Lens,Instruments,Optics,64.00,Active,Lens used for visual inspection.
+S93,Advanced Support Visit,Services,Support,116.00,Active,Visit for advanced troubleshooting.
+A28,Canvas Tool Bag,Apparel,Accessories,26.99,Active,Tool bag designed for carrying equipment.
+67,General Utility Strap,Misc,General,14.75,Active,Strap used for securing items.
+A44,Canvas Work Jacket,Apparel,Clothing,30.49,Active,Jacket suitable for work environments.
+A39,Utility Tool Apron,Apparel,Accessories,26.50,Active,Apron designed for tool carrying.
+S35,Support Service Call,Services,Support,105.00,Active,Call for equipment support.
+P94,Steel Support Rail,Parts,Hardware,45.99,Active,Rail used for structural reinforcement.
+I76,Digital Precision Gauge,Instruments,Measurement,67.75,Active,Gauge used for accurate readings.
+42,General Utility Tray,Misc,General,12.00,Active,Tray used for organizing items.
+S81,Support Troubleshooting Visit,Services,Support,107.50,Active,Visit for troubleshooting equipment.
+S82,Maintenance Evaluation Visit,Services,Support,108.50,Active,Visit for evaluating maintenance needs.
+39,General Utility Clip,Misc,General,11.75,Active,Clip used for fastening or storage.
+I17,Optical Inspection Mirror,Instruments,Optics,64.25,Active,Mirror used for inspection tasks.
+A66,Canvas Work Pants,Apparel,Clothing,29.75,Active,Pants designed for work environments.
+A13,Cotton Utility Shirt,Apparel,Clothing,24.75,Active,Shirt suitable for daily work.
+A41,Canvas Tool Roll,Apparel,Accessories,26.75,Active,Roll designed for organizing tools.
+P27,Steel Washer Plate,Parts,Hardware,21.75,Active,Plate used for reinforcement.
+I35,Optical Viewing Scope,Instruments,Optics,67.50,Active,Scope used for visual inspection.
+24,General Utility Box,Misc,General,10.75,Active,Box used for storage.
+S59,Support Evaluation Call,Services,Support,104.50,Active,Call for equipment evaluation.
+75,General Utility Hook,Misc,General,14.25,Active,Hook used for storage.
+P71,Steel Mounting Plate,Parts,Hardware,33.75,Active,Plate used for mounting.
+A82,Canvas Utility Vest,Apparel,Clothing,31.49,Active,Vest designed for carrying tools.
+40,General Utility Tray,Misc,General,12.00,Active,Tray used for organizing items.
+P38,Steel Support Clip,Parts,Hardware,23.25,Active,Clip used for securing components.
+27,General Utility Pad,Misc,General,10.50,Active,Pad used for cleaning or cushioning.
+66,General Utility Strap,Misc,General,14.50,Active,Strap used for securing items.
+A25,Canvas Tool Apron,Apparel,Accessories,26.25,Active,Apron designed for carrying tools.
+S85,Support Troubleshooting Call,Services,Support,109.50,Active,Call for troubleshooting equipment.
+I80,Digital Measuring Gauge,Instruments,Measurement,66.75,Active,Gauge used for accurate measurement.
+74,General Utility Hook,Misc,General,14.00,Active,Hook used for storage.
+P18,Small Bolt Set,Parts,Hardware,18.49,Active,Bolt set used for light fastening.
+S34,Installation Review Visit,Services,Installation,126.50,Active,Visit for reviewing installation quality.
+A62,Canvas Work Shirt,Apparel,Clothing,29.25,Active,Shirt designed for work environments.
+I30,Optical Viewing Lens,Instruments,Optics,66.50,Active,Lens used for inspection tasks.
+I75,Digital Precision Meter,Instruments,Measurement,67.25,Active,Meter used for accurate readings.
+30,General Utility Container,Misc,General,11.25,Active,Container used for storage.
+17,General Utility Pad,Misc,General,10.25,Active,Pad used for cleaning or cushioning.
+I69,Precision Depth Gauge,Instruments,Measurement,63.50,Active,Gauge used for depth measurement.
+I26,Optical Viewing Mirror,Instruments,Optics,65.50,Active,Mirror used for inspection tasks.
+I16,Optical Inspection Lens,Instruments,Optics,64.75,Active,Lens used for close‑range inspection.
+A88,Canvas Utility Jacket,Apparel,Clothing,32.75,Active,Jacket designed for work environments.
+A93,Workwear Canvas Vest,Apparel,Clothing,33.25,Active,Vest suitable for carrying tools.
+P46,Steel Support Clamp,Parts,Hardware,24.99,Active,Clamp used for reinforcement.
+I83,Digital Measuring Probe,Instruments,Measurement,67.00,Active,Probe used for measurement tasks.
+36,General Utility Tray,Misc,General,11.75,Active,Tray used for organizing items.
+48,General Utility Clip,Misc,General,12.50,Active,Clip used for fastening or storage.
+A70,Canvas Work Hoodie,Apparel,Clothing,31.75,Active,Hoodie designed for work environments.
+A14,Cotton Utility Tee,Apparel,Clothing,24.25,Active,Soft tee suitable for daily work.
+S23,Installation Assistance Visit,Services,Installation,130.50,Active,Visit for installation assistance.
+A43,Canvas Tool Bag,Apparel,Accessories,27.25,Active,Tool bag designed for carrying equipment.
+A49,Canvas Utility Apron,Apparel,Accessories,26.99,Active,Apron designed for tool carrying.
+P47,Steel Mounting Clip,Parts,Hardware,24.49,Active,Clip used for securing components.
+S53,Support Troubleshooting Call,Services,Support,105.50,Active,Call for troubleshooting equipment.
+P81,Steel Support Rail,Parts,Hardware,38.75,Active,Rail used for structural support.
+I32,Optical Viewing Scope,Instruments,Optics,66.75,Active,Scope used for visual inspection.
+P28,Steel Washer Set,Parts,Hardware,21.99,Active,Washer set used for fastening.
+P62,Threaded Steel Stud,Parts,Hardware,30.25,Active,Stud used for fastening and mounting.
+S94,Advanced Support Visit,Services,Support,118.50,Active,Visit for advanced troubleshooting.
+62,General Utility Hook,Misc,General,14.25,Active,Hook used for storage.
+I20,Optical Viewing Lens,Instruments,Optics,65.75,Active,Lens used for inspection tasks.
+A24,Canvas Tool Roll,Apparel,Accessories,26.50,Active,Roll designed for organizing tools.
+A45,Canvas Work Jacket,Apparel,Clothing,30.75,Active,Jacket suitable for work environments.
+I28,Optical Inspection Mirror,Instruments,Optics,66.25,Active,Mirror used for inspection tasks.
+A21,Cotton Utility Shirt,Apparel,Clothing,24.75,Active,Shirt designed for daily work.
+I61,Digital Measuring Gauge,Instruments,Measurement,62.25,Active,Gauge used for accurate measurement.
+S40,Support Service Visit,Services,Support,106.50,Active,Visit for equipment support.
+A22,Canvas Utility Pants,Apparel,Clothing,28.75,Active,Pants designed for work environments.
+I90,Optical Field Viewer,Instruments,Optics,75.50,Active,Viewer used for field inspection.
+A27,Canvas Tool Apron,Apparel,Accessories,26.25,Active,Apron designed for carrying tools.
+I45,Optical Viewing Lens,Instruments,Optics,69.00,Active,Lens used for visual inspection.
+S27,Installation Service Call,Services,Installation,133.00,Active,Call for equipment installation.
+A72,Canvas Work Vest,Apparel,Clothing,31.25,Active,Vest designed for carrying tools.
+I41,Optical Inspection Scope,Instruments,Optics,68.75,Active,Scope used for visual inspection.
+38,General Utility Clip,Misc,General,11.75,Active,Clip used for fastening or storage.
+25,General Utility Box,Misc,General,10.50,Active,Box used for storage.
+S44,Support Troubleshooting Visit,Services,Support,103.50,Active,Visit for troubleshooting equipment.
+S61,Maintenance Support Visit,Services,Support,108.25,Active,Visit for routine maintenance.
+I15,Optical Viewing Mirror,Instruments,Optics,64.50,Active,Mirror used for inspection tasks.
+A50,Canvas Utility Shirt,Apparel,Clothing,29.00,Active,Shirt designed for work environments.
+A55,Canvas Work Pants,Apparel,Clothing,29.50,Active,Pants suitable for daily work.
+A42,Canvas Tool Bag,Apparel,Accessories,27.00,Active,Tool bag designed for carrying equipment.
+S66,Support Evaluation Call,Services,Support,107.75,Active,Call for equipment evaluation.
+47,General Utility Hook,Misc,General,12.50,Active,Hook used for storage.
+94,General Utility Tray,Misc,General,15.75,Active,Tray used for organizing items.
+S32,Installation Review Visit,Services,Installation,135.00,Active,Visit for reviewing installation quality.
+A23,Canvas Utility Apron,Apparel,Accessories,26.50,Active,Apron designed for tool carrying.
+S11,Installation Assistance Visit,Services,Installation,122.00,Active,Visit for installation assistance.
+A35,Canvas Work Shirt,Apparel,Clothing,28.75,Active,Shirt designed for work environments.
+55,General Utility Pad,Misc,General,13.50,Active,Pad used for cleaning or cushioning.
+A40,Canvas Utility Jacket,Apparel,Clothing,30.50,Active,Jacket suitable for work environments.
+A26,Canvas Tool Apron,Apparel,Accessories,26.25,Active,Apron designed for carrying tools.
+I48,Digital Measuring Probe,Instruments,Measurement,57.25,Active,Probe used for measurement tasks.
+A12,Cotton Utility Tee,Apparel,Clothing,24.25,Active,Soft tee suitable for daily work.
+A94,Canvas Work Vest,Apparel,Clothing,33.00,Active,Vest designed for carrying tools.
+S54,Support Troubleshooting Visit,Services,Support,105.75,Active,Visit for troubleshooting equipment.
+I10,Optical Viewing Lens,Instruments,Optics,63.75,Active,Lens used for visual inspection.
+A51,Canvas Utility Pants,Apparel,Clothing,29.25,Active,Pants designed for work environments.
+S52,Support Service Call,Services,Support,104.75,Active,Call for equipment support.
+A48,Canvas Tool Bag,Apparel,Accessories,27.00,Active,Tool bag designed for carrying equipment.
+S41,Support Evaluation Visit,Services,Support,106.75,Active,Visit for evaluating equipment.
+28,General Utility Box,Misc,General,11.00,Active,Box used for storage.
+I89,Optical Field Lens,Instruments,Optics,78.25,Active,Lens used for field inspection.
+S39,Installation Review Call,Services,Installation,127.50,Active,Call for reviewing installation quality.
+I34,Optical Viewing Scope,Instruments,Optics,67.25,Active,Scope used for visual inspection.
+A63,Canvas Utility Shirt,Apparel,Clothing,29.00,Active,Shirt designed for work environments.
+S87,Support Troubleshooting Visit,Services,Support,110.00,Active,Visit for troubleshooting equipment.
+I19,Optical Inspection Mirror,Instruments,Optics,64.75,Active,Mirror used for inspection tasks.
+A98,Canvas Work Jacket,Apparel,Clothing,33.50,Active,Jacket suitable for work environments.
+A56,Canvas Utility Pants,Apparel,Clothing,29.75,Active,Pants designed for work environments.
+A89,Canvas Utility Vest,Apparel,Clothing,32.50,Active,Vest designed for carrying tools.
+I21,Optical Viewing Lens,Instruments,Optics,65.25,Active,Lens used for visual inspection.
+A29,Canvas Tool Apron,Apparel,Accessories,26.50,Active,Apron designed for carrying tools.
+I39,Optical Inspection Scope,Instruments,Optics,68.50,Active,Scope used for visual inspection.
+S50,Support Service Visit,Services,Support,105.25,Active,Visit for equipment support.
+A65,Canvas Work Pants,Apparel,Clothing,29.75,Active,Pants designed for work environments.
+S88,Support Evaluation Call,Services,Support,110.50,Active,Call for equipment evaluation.
+S18,Installation Assistance Call,Services,Installation,129.50,Active,Call for installation assistance.
+I47,Optical Viewing Mirror,Instruments,Optics,69.00,Active,Mirror used for inspection tasks.
+A57,Canvas Utility Shirt,Apparel,Clothing,29.50,Active,Shirt designed for work environments.
+19,General Utility Pad,Misc,General,10.75,Active,Pad used for cleaning or cushioning.
+A64,Canvas Work Jacket,Apparel,Clothing,30.75,Active,Jacket suitable for work environments.
+I14,Optical Viewing Lens,Instruments,Optics,64.50,Active,Lens used for visual inspection.
+S14,Installation Assistance Visit,Services,Installation,123.00,Active,Visit for installation assistance.
+A67,Canvas Utility Vest,Apparel,Clothing,31.75,Active,Vest designed for carrying tools.
+S10,Installation Service Call,Services,Installation,121.50,Active,Call for equipment installation.
+S71,Support Troubleshooting Visit,Services,Support,109.75,Active,Visit for troubleshooting equipment.
+S24,Installation Review Visit,Services,Installation,131.50,Active,Visit for reviewing installation quality.
+33,General Utility Tray,Misc,General,11.50,Active,Tray used for organizing items

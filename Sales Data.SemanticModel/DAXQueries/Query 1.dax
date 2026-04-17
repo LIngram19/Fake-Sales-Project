@@ -1,0 +1,2 @@
+EVALUATE
+FILTER(ADDCOLUMNS('Sales Data', "Rank", [Sales Ranking Within Year]), [Rank] <= 3)

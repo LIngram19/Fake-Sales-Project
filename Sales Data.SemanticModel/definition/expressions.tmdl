@@ -1,0 +1,48 @@
+expression 'Columns To Select' =
+		let
+		    Source = Excel.Workbook(File.Contents("C:\Users\Logan\Downloads\Power_Query_Practice_Data.xlsx"), null, true),
+		    #"Removed Other Columns" = Table.SelectColumns(Source,{"Name","Data"}),
+		    Data = #"Removed Other Columns"{0}[Data],
+		    #"Promoted Headers" = Table.PromoteHeaders(Data, [PromoteAllScalars=true]),
+		    #"Removed Other Columns1" = Table.SelectColumns(#"Promoted Headers",{"TransactionID", "CustomerName", "Email", "Phone", "State", "Date", "Amount", "Category", "Notes", "Status", "ProductCode", "Quantity"}),
+		    Custom1 = Table.ColumnNames(#"Removed Other Columns1")
+		in
+		    Custom1
+	lineageTag: 481ef39d-c99a-45eb-8ad6-e3f425c98324
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = List
+
+expression 'Sales Sheet Cleaner' = ```
+		(SheetsToClean as table) =>
+		
+		let
+		    #"Promoted Headers" = Table.PromoteHeaders(SheetsToClean, [PromoteAllScalars=true]),
+		    #"Only Select Columns From Standard List" = Table.SelectColumns(#"Promoted Headers", #"Columns To Select"),
+		    // No need for TXN-YEAR. Year is in transaction date and TXN is not needed
+		    #"Extracted Last Characters" = Table.TransformColumns(#"Only Select Columns From Standard List", {{"TransactionID", each Text.TrimStart(Text.End(_, 6),"0"), type text}}),
+		    #"Trimmed Text" = Table.TransformColumns(#"Extracted Last Characters",{{"CustomerName", Text.Trim, type text}, {"Email", Text.Trim, type text}, {"State", Text.Trim, type text}, {"Category", Text.Trim, type text}, {"Notes", Text.Trim, type text}, {"Status", Text.Trim, type text}, {"ProductCode", Text.Trim, type text}, {"Quantity", Text.Trim, type text}}),
+		    #"Correct Capitalization" = Table.TransformColumns(#"Trimmed Text",{{"CustomerName", Text.Proper, type text}, {"Category", Text.Proper}, {"Status", Text.Proper}, {"State", Text.Upper}, {"ProductCode", Text.Upper}}),
+		    #"Create Valid Email Check" = Table.AddColumn(#"Correct Capitalization", "Valid Email", each try List.Count(
+		    List.Select(
+		        Text.ToList([Email]), each 
+		           Text.Contains(_, "@"))) = 1 otherwise false, type logical),
+		    #"Changed Type1" = Table.TransformColumnTypes(#"Create Valid Email Check",{{"Amount", type text}}),
+		    Custom1 = Table.TransformColumns(#"Changed Type1", {{"Phone", each Text.Remove(_, {"(", ")", "+", ".", "-", " ", "/"})}}),
+		    #"Replaced Value" = Table.ReplaceValue(Custom1,"USD","",Replacer.ReplaceText,{"Amount"}),
+		    #"Extracted Text Before Delimiter" = Table.TransformColumns(#"Replaced Value", {{"Quantity", each Text.BeforeDelimiter(_, " "), type text}, {"Date", each if Text.Contains(_, ":") then Text.BeforeDelimiter(_, "T") else _}}),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Extracted Text Before Delimiter",{{"Amount", Currency.Type}, {"Quantity", Int64.Type}}),
+		    #"Changed Type with Locale" = Table.TransformColumns(#"Changed Type", {{"Date", each try Date.FromText(_, [Culture = "en-US"] ) otherwise Date.FromText(_, [Culture = "en-GB"] )}, {"ProductCode", each Text.Remove(_, {"-", "_"})}}),
+		    Custom2 = Table.TransformColumns(#"Changed Type with Locale", {"ProductCode", each Text.Insert(_, Text.PositionOfAny(_, {"0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0"}), "-")}),
+		    #"Replaced Errors" = Table.ReplaceErrorValues(Custom2, {{"TransactionID", null}, {"CustomerName", null}, {"Email", null}, {"Phone", null}, {"State", null}, {"Date", null}, {"Amount", null}, {"Category", null}, {"Notes", null}, {"Status", null}, {"ProductCode", null}, {"Quantity", null}}),
+		    #"Simplify Product Codes" = Table.TransformColumns(#"Replaced Errors", {"ProductCode", each Text.Combine({Text.Start(Text.BeforeDelimiter(_,"-"), 1), Text.Start(Text.AfterDelimiter(_, "-"), 2)})})
+		in
+		    #"Simplify Product Codes"
+		```
+	lineageTag: e7c2f6fc-6476-4565-8a10-e293704cbaca
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Function
+

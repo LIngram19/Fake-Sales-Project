@@ -1,0 +1,50 @@
+createOrReplace
+
+	table Calendar
+
+		column Dates
+			formatString: Short Date
+			summarizeBy: none
+			sourceColumn: [Date]
+
+			annotation SummarizationSetBy = Automatic
+
+		column Year = YEAR('Calendar'[Dates])
+			formatString: 0
+			summarizeBy: sum
+
+			annotation SummarizationSetBy = Automatic
+
+		column Quarter = ```
+				
+				
+				    CONCATENATE("Q", FORMAT(ROUNDUP(DIVIDE(MONTH('Calendar'[Dates]), 3), 0), "#"))
+				```
+			summarizeBy: none
+
+			annotation SummarizationSetBy = Automatic
+
+		column Month = MONTH('Calendar'[Dates])
+			formatString: 0
+			summarizeBy: sum
+
+			annotation SummarizationSetBy = Automatic
+
+		column Month-Year = FORMAT('Calendar'[Dates], "mm-yyyy")
+			summarizeBy: none
+			sortByColumn: 'MY Sort'
+
+			annotation SummarizationSetBy = Automatic
+
+		column 'MY Sort' = YEAR('Calendar'[Dates])*100 + MONTH('Calendar'[Dates])
+			formatString: 0
+			summarizeBy: sum
+
+			annotation SummarizationSetBy = Automatic
+
+		partition Calendar = calculated
+			mode: import
+			source = CALENDARAUTO()
+
+		annotation PBI_Id = 2ad6593e8e5d4404ba9fb634da841066
+

@@ -1,0 +1,23 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Sales Data","Product_Details","Columns To Select","Sales Sheet Cleaner","Measure Table","Salespersons Data"]
+
+annotation PBI_ProTooling = ["DaxQueryView_Desktop","TMDLView_Desktop","DevMode"]
+
+ref table 'Sales Data'
+ref table Product_Details
+ref table 'Measure Table'
+ref table Calendar
+ref table 'Salespersons Data'
+ref table 'Category Sales Missing Date Within Each Year'
+
+ref cultureInfo en-US
+

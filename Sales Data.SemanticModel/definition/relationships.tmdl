@@ -1,0 +1,12 @@
+relationship 738e2b81-e7c4-60d3-21ed-1b74f28e3b5d
+	fromColumn: 'Sales Data'.ProductCode
+	toColumn: Product_Details.ProductCode
+
+relationship 51afd203-b2f0-02ce-d96f-5ae14087f988
+	fromColumn: 'Sales Data'.Date
+	toColumn: Calendar.Date
+
+relationship 0b35890b-0679-17c6-a876-f6d06049500d
+	fromColumn: 'Salespersons Data'.sales_month
+	toColumn: Calendar.Date
+

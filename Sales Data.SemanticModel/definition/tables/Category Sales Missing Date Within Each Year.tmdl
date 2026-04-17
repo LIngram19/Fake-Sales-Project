@@ -1,0 +1,56 @@
+table 'Category Sales Missing Date Within Each Year'
+	lineageTag: 854ac6ad-14a8-4043-92e1-7078c2ae9878
+
+	column 'Year From Sheet'
+		formatString: 0
+		lineageTag: df416a6f-4f3a-442b-aa55-7bcdb862d0da
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: Sales Data[Year From Sheet]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total Sales'
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 86e51b9c-302d-46d8-aae0-058124ac55a8
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Total Sales]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cleaned Category'
+		lineageTag: a99d99bb-47cc-4654-9a89-79916901335b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: Sales Data[Cleaned Category]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Annual Category Sales Ranking' = ```
+			
+			 
+			VAR ThisYear = [Year From Sheet]
+			    RETURN
+			        RANKX(
+			            FILTER('Category Sales Missing Date Within Each Year', [Year From Sheet] = ThisYear),
+			            [Total Sales],
+			            ,
+			            DESC
+			        )
+			```
+		formatString: 0
+		lineageTag: 3fc3af75-207a-4aaa-9b21-1f14b97439ab
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Category Sales Missing Date Within Each Year' = calculated
+		mode: import
+		source =
+				
+				
+				CALCULATETABLE(SUMMARIZECOLUMNS('Sales Data'[Year From Sheet], 'Sales Data'[Cleaned Category], "Total Sales", ROUNDUP(SUM('Sales Data'[Amount]), 0)), ISBLANK('Sales Data'[Date]))
+
+	annotation PBI_Id = 198fb6ec14c544a6b88f4968ff70a0f6
+

@@ -1,0 +1,88 @@
+table 'Salespersons Data'
+	lineageTag: c1f8527d-7fe4-46d5-adee-5db483249c20
+
+	column salesperson
+		dataType: string
+		lineageTag: 3bd2b2b2-030d-4497-a347-bc78870e7a86
+		summarizeBy: none
+		sourceColumn: salesperson
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: d1502ad0-7c8a-4528-8ae1-8b3c9e5090ef
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_sales
+		dataType: int64
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: f57065dc-d261-4b8d-a4f8-e19b591a5977
+		summarizeBy: sum
+		sourceColumn: total_sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column area_of_sales
+		dataType: string
+		lineageTag: 75d2d922-4835-4296-8678-0ef940b08ff8
+		summarizeBy: none
+		sourceColumn: area_of_sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column sales_month
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 59714c4c-38e6-42c8-bec7-9a5df42ce101
+		summarizeBy: none
+		sourceColumn: sales_month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column max_invoice_amount_for_category
+		dataType: int64
+		formatString: 0
+		lineageTag: 9875a115-bf24-4503-91f3-e6fcef54e4f4
+		summarizeBy: sum
+		sourceColumn: max_invoice_amount_for_category
+
+		annotation SummarizationSetBy = Automatic
+
+	column invoice_count_for_category
+		dataType: int64
+		formatString: 0
+		lineageTag: 00ba4a4d-bcfa-424a-9615-2f519b47f12a
+		summarizeBy: sum
+		sourceColumn: invoice_count_for_category
+
+		annotation SummarizationSetBy = Automatic
+
+	column commission_rate
+		dataType: double
+		lineageTag: e9992e98-ae64-4018-8caf-20cf32cea5e5
+		summarizeBy: sum
+		sourceColumn: commission_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Salespersons Data' = m
+		mode: import
+		source =
+				let
+				    Source = Value.NativeQuery(PostgreSQL.Database("localhost", "DB_FakeData"), "WITH currentcommissionrates AS (#(lf)    SELECT#(lf)        salesperson,#(lf)        commission_rate#(lf)    FROM sales_rep_commission_rates srcr#(lf)    WHERE EXISTS (#(lf)        SELECT 1#(lf)        FROM current_sales_reps csr#(lf)        WHERE csr.salesperson = srcr.salesperson#(lf)        )#(lf)    )#(lf)    ,#(lf)    MonthlySales AS (#(lf)        SELECT#(lf)          salesperson#(lf)        , sales_month#(lf)        , area_of_sales#(lf)        , category#(lf)        , SUM(total_sales) AS total_sales#(lf)        , MAX(total_sales) AS max_invoice_amount_for_category#(lf)        , count(total_sales) AS invoice_count_for_category#(lf)        FROM sales_data#(lf)        GROUP BY salesperson, sales_month, area_of_sales, category#(lf)    )#(lf)SELECT#(lf)    ms.*#(lf)    , ccr.commission_rate#(lf)FROM MonthlySales ms#(lf)JOIN currentcommissionrates ccr ON ms.salesperson = ccr.salesperson", null, [EnableFolding=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"commission_rate", Percentage.Type}, {"sales_month", type date}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

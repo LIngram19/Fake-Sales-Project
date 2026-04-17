@@ -1,0 +1,76 @@
+table Product_Details
+	lineageTag: 483fda95-eedb-47e9-8f88-68f40749e292
+
+	column ProductCode
+		dataType: string
+		lineageTag: a25a765f-c5d1-4d47-83fd-1555b246f51e
+		summarizeBy: none
+		sourceColumn: ProductCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductName
+		dataType: string
+		lineageTag: a4606b93-9d12-4f9d-b374-315265047938
+		summarizeBy: none
+		sourceColumn: ProductName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 3336c2e2-e8a4-492d-b189-c53093a9c040
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnitPrice
+		dataType: double
+		lineageTag: c3978372-b858-4876-82da-b61f02bee417
+		summarizeBy: none
+		sourceColumn: UnitPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Subcategory
+		dataType: string
+		lineageTag: 129c2271-3441-4482-a416-708014ace2ae
+		summarizeBy: none
+		sourceColumn: Subcategory
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: 8d71e517-5f0f-4311-8bc9-7e0eb52ce2af
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		dataType: string
+		lineageTag: 4cee73ea-d083-4fb9-8eb2-3a3a49a051d5
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Product_Details = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Logan\Documents\Product_Details.csv"),[Delimiter=",", Columns=7, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"ProductCode", type text}, {"ProductName", type text}, {"Category", type text}, {"Subcategory", type text}, {"UnitPrice", type number}, {"Status", type text}, {"Description", type text}}),
+				    #"Removed Duplicates" = Table.Distinct(#"Changed Type", {"ProductCode"})
+				in
+				    #"Removed Duplicates"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
