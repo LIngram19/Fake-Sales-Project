@@ -493,8 +493,9 @@
       "fontFace": "Arial"
     },
     "label": {
-      "color": "#EDF5FC",
-      "fontFace": "Arial"
+      "color": "#CDCDCD",
+      "fontFace": "Arial",
+      "fontSize": 16
     },
     "largeTitle": {
       "color": "#EDF5FC",

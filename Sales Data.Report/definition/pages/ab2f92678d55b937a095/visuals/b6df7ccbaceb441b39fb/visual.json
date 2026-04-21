@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "b6df7ccbaceb441b39fb",
   "position": {
-    "x": 19.6846638694294,
-    "y": 33.312508086726673,
+    "x": 19.518531591951994,
+    "y": 79.700670667137317,
     "z": 0,
-    "height": 187.76140921609581,
-    "width": 331.61087595423373,
+    "height": 283.01870808330392,
+    "width": 527.00035298270382,
     "tabOrder": 0
   },
   "visual": {
@@ -28,6 +28,48 @@
               },
               "queryRef": "Measure Table.Total Sales",
               "nativeQueryRef": "Total Gross Sales"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measure Table"
+                    }
+                  },
+                  "Property": "Average Invoice Amount"
+                }
+              },
+              "queryRef": "Measure Table.Average Invoice Amount",
+              "nativeQueryRef": "Average Invoice Amount"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measure Table"
+                    }
+                  },
+                  "Property": "Average Completed Invoice Amount"
+                }
+              },
+              "queryRef": "Measure Table.Average Completed Invoice Amount",
+              "nativeQueryRef": "Average Completed Invoice Amount"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measure Table"
+                    }
+                  },
+                  "Property": "% of completed sales (lifetime)"
+                }
+              },
+              "queryRef": "Measure Table.% of completed sales (lifetime)",
+              "nativeQueryRef": "% of completed sales (lifetime)"
             }
           ]
         }
@@ -84,6 +126,84 @@
                   "Value": "24D"
                 }
               }
+            },
+            "textWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        },
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Lifetime Gross Sales'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Measure Table.Total Sales"
+          }
+        }
+      ],
+      "accentBar": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "layout": [
+        {
+          "properties": {
+            "orientation": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "columnCount": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
+                }
+              }
+            },
+            "rowCount": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "backgroundShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
             }
           },
           "selector": {
@@ -93,5 +213,65 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c84532b8d4310a9406cb",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measure Table"
+              }
+            },
+            "Property": "Total Gross Sales"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4bef95f0b7c81865305b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measure Table"
+              }
+            },
+            "Property": "Average Invoice Amount"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "5dab75a11052650108d0",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measure Table"
+              }
+            },
+            "Property": "Average Completed Invoice Amount"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "8cbc2ba3c6081092b68a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measure Table"
+              }
+            },
+            "Property": "% of completed sales (lifetime)"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

@@ -4,7 +4,7 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 84,
+        "x": 0,
         "y": 0
       },
       "nodes": [
@@ -79,6 +79,19 @@
           "nodeIndex": "Category Sales Missing Date Within Each Year",
           "size": {
             "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1604.6221629171368,
+            "y": 160.05942283342233
+          },
+          "nodeIndex": "Salesperson Sales Breakdown",
+          "nodeLineageTag": "db07cc59-84eb-4442-9c7f-2bccec02e2b7",
+          "size": {
+            "height": 152,
             "width": 234
           },
           "zIndex": 0

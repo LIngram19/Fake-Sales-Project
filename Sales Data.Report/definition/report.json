@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "Power_BI_Theme_Generator_-_BIB6025126278606019.json",
+      "name": "Power_BI_Theme_Generator_-_BIB8500628984888698.json",
       "reportVersionAtImport": {
         "visual": "2.7.0",
         "report": "3.2.0",
@@ -40,7 +40,7 @@
           "expanded": {
             "expr": {
               "Literal": {
-                "Value": "true"
+                "Value": "false"
               }
             }
           }
@@ -65,8 +65,8 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "Power_BI_Theme_Generator_-_BIB6025126278606019.json",
-          "path": "Power_BI_Theme_Generator_-_BIB6025126278606019.json",
+          "name": "Power_BI_Theme_Generator_-_BIB8500628984888698.json",
+          "path": "Power_BI_Theme_Generator_-_BIB8500628984888698.json",
           "type": "CustomTheme"
         }
       ]

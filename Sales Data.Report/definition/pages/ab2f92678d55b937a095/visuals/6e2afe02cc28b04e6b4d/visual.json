@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "6e2afe02cc28b04e6b4d",
   "position": {
-    "x": 610.39839442663038,
-    "y": 308.03386467969273,
+    "x": 564.4108718672785,
+    "y": 374.10518884574657,
     "z": 2000,
-    "height": 357.16810076357012,
-    "width": 636.85529077948752,
+    "height": 313.92304977056125,
+    "width": 689.65478291563716,
     "tabOrder": 2000
   },
   "visual": {
@@ -73,19 +73,18 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "Measure Table"
+                    "Entity": "Calendar"
                   }
                 },
-                "Property": "Total Sales Change MoM"
+                "Property": "Year"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
-        ],
-        "isDefaultSort": true
+        ]
       }
     },
     "objects": {
@@ -386,6 +385,20 @@
             }
           ]
         }
+      },
+      {
+        "name": "3a46b9b82bdda7bde5d9",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measure Table"
+              }
+            },
+            "Property": "Total Sales Change MoM"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

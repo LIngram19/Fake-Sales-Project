@@ -18,6 +18,7 @@ ref table 'Measure Table'
 ref table Calendar
 ref table 'Salespersons Data'
 ref table 'Category Sales Missing Date Within Each Year'
+ref table 'Salesperson Sales Breakdown'
 
 ref cultureInfo en-US
 

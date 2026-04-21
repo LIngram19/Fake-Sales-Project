@@ -3,18 +3,22 @@ table 'Measure Table'
 
 	measure 'Total Gross Sales' = SUMX('Sales Data', 'Sales Data'[Amount])
 		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales Measures
 		lineageTag: a563bbed-f618-4f6e-964f-23816f0a7935
 
 	measure 'Total Completed Sales' = CALCULATE([Total Gross Sales], 'Sales Data'[Clean Status] = "Completed")
 		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Sales Measures
 		lineageTag: 51b89755-8a1d-4f65-98a6-ebe0ff679f24
 
 	measure 'Completed Sales Change % MoM' = fn_MoM([Total Completed Sales])
 		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Sales Measures\% Change
 		lineageTag: a2bc5737-ac52-4f29-bf7c-5d22b3beb1cf
 
 	measure 'Total Sales Change MoM' = fn_MoM('Measure Table'[Total Gross Sales])
 		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Sales Measures
 		lineageTag: 0396a6ea-e7d9-42e8-a54f-d10a8ad96d5b
 
 	measure 'Top 3 No-Date Categories Per Year' =
@@ -28,7 +32,68 @@ table 'Measure Table'
 			
 			IF(ReturnedRank <= 3, 1, 0)
 		formatString: 0
+		displayFolder: Sales Measures
 		lineageTag: 22944e18-09a2-495d-8bb9-a42518456e2b
+
+	measure 'Total Salesperson Sales' = SUMX('Salespersons Data', 'Salespersons Data'[total_sales])
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Salesperson Measures
+		lineageTag: 63b65666-9b41-428c-b1fc-e512d64ca062
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Commission Earned' = SUMX('Salespersons Data', 'Salespersons Data'[commission_rate] * 'Salespersons Data'[total_sales])
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Salesperson Measures
+		lineageTag: 3f422c7d-6fd3-4369-9f69-9bbbaf7bff4f
+
+	measure 'Lifetime Sales' = CALCULATE([Total Salesperson Sales], REMOVEFILTERS('Calendar'[Date]))
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Salesperson Measures
+		lineageTag: a2e82be2-0d19-4994-8396-9c9133dea3fd
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Number of Sales' = SUMX('Salespersons Data', 'Salespersons Data'[invoice_count_for_category])
+		formatString: 0
+		displayFolder: Salesperson Measures
+		lineageTag: f7729cbd-8d1c-4d62-880b-08b27009a5cc
+
+	measure 'Average Invoice Amount' = CALCULATE(AVERAGE('Sales Data'[Amount]), REMOVEFILTERS('Sales Data'[Category]))
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: f7386ff1-7b58-46ee-a70a-65be9201d572
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Average Completed Invoice Amount' = CALCULATE([Average Invoice Amount], 'Sales Data'[Clean Status] = "Completed")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 0af19afd-fe0c-47fc-875d-776e51d90bd7
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure '% of completed sales (lifetime)' =
+			
+			
+			VAR LifetimeCompletedSales = CALCULATE(SUM('Sales Data'[Amount]), ALL('Sales Data'), ALL('Calendar'), 'Sales Data'[Clean Status] = "Completed")
+			VAR LIfetimeSales = CALCULATE(SUM('Sales Data'[Amount]), ALL('Sales Data'), ALL('Calendar'))
+			
+			RETURN
+			
+			DIVIDE(LifetimeCompletedSales, [Lifetime Sales])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 6aba07e1-f345-45df-9c63-cccd5c178dd6
+
+	measure 'Sales Table Title' =
+			
+			
+			VAR FirstPart = "Sales by "
+			VAR SecondPart = MAX('Salesperson Sales Breakdown'[Salesperson Sales Breakdown])
+			
+			RETURN
+			
+			FirstPart & SecondPart
+		displayFolder: Salesperson Measures
+		lineageTag: ad9c3823-6ca6-47f5-8f9d-a4bef26094ca
 
 	partition 'Measure Table' = m
 		mode: import

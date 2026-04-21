@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "7e90ec931123590a963b",
   "position": {
-    "x": 18.897783109183603,
-    "y": 308.03386467969273,
+    "x": 19.518531591951994,
+    "y": 374.10518884574657,
     "z": 1000,
-    "height": 379.84544049459043,
-    "width": 497.01169577152882,
+    "height": 313.92304977056125,
+    "width": 527.00035298270382,
     "tabOrder": 1000
   },
   "visual": {
@@ -177,6 +177,34 @@
             }
           ]
         }
+      },
+      {
+        "name": "51cf1a55c3d641240608",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measure Table"
+              }
+            },
+            "Property": "Total Completed Sales"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ffb320ed5e00a116ca90",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measure Table"
+              }
+            },
+            "Property": "Total Gross Sales"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

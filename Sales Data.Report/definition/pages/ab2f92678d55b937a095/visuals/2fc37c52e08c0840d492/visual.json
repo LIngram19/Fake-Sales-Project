@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "2fc37c52e08c0840d492",
   "position": {
-    "x": 782.36822072020118,
-    "y": 0,
+    "x": 564.4108718672785,
+    "y": 79.700670667137317,
     "z": 3000,
-    "height": 285.35652494867242,
-    "width": 497.01169577152882,
+    "height": 279.76561948464524,
+    "width": 497.72255559477588,
     "tabOrder": 3000
   },
   "visual": {
@@ -158,5 +158,75 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "27c61fe0088961c4c0ba",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Calendar"
+              }
+            },
+            "Property": "Month-Year"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "c76d96bc25d1d00e2a82",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Sales Data"
+              }
+            },
+            "Property": "Cleaned Category"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "983838e0de0e51ce6d54",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Sales Data"
+                  }
+                },
+                "Property": "Amount"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "0a4cded7b6e00580ac0b",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Sales Data"
+                  }
+                },
+                "Property": "Amount"
+              }
+            },
+            "Function": 5
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

@@ -1,0 +1,48 @@
+table 'Salesperson Sales Breakdown'
+	lineageTag: db07cc59-84eb-4442-9c7f-2bccec02e2b7
+
+	column 'Salesperson Sales Breakdown'
+		lineageTag: 0eb5aac6-270b-4598-bd4d-b8d421717a0c
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Salesperson Sales Breakdown Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Salesperson Sales Breakdown Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Salesperson Sales Breakdown Fields'
+		isHidden
+		lineageTag: b1920ed2-ed5b-4589-9cdb-0ed255a49c83
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Salesperson Sales Breakdown Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Salesperson Sales Breakdown Order'
+		isHidden
+		formatString: 0
+		lineageTag: 6fe472bc-eee0-4a55-ba0d-adf7f974c5dc
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Salesperson Sales Breakdown' = calculated
+		mode: import
+		source =
+				{
+				    ("category", NAMEOF('Salespersons Data'[category]), 0),
+				    ("area_of_sales", NAMEOF('Salespersons Data'[area_of_sales]), 1)
+				}
+
+	annotation PBI_Id = a2e637df6c914e29a4764060dbb37c10
+

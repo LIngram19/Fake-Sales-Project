@@ -1,2 +1,12 @@
-EVALUATE
-FILTER(ADDCOLUMNS('Sales Data', "Rank", [Sales Ranking Within Year]), [Rank] <= 3)
+DEFINE
+
+MEASURE 'Measure Table'[Average Invoice Amount] = CALCULATE(AVERAGE('Sales Data'[Amount]), REMOVEFILTERS('Sales Data'[Category]))
+MEASURE 'Measure Table'[Average Completed Invoice Amount] = CALCULATE([Average Invoice Amount], 'Sales Data'[Clean Status] = "Completed")
+MEASURE 'Measure Table'[% of completed sales (lifetime)] = 
+
+VAR LifetimeCompletedSales = CALCULATE(SUM('Sales Data'[Amount]), ALL('Sales Data'), 'Sales Data'[Clean Status] = "Completed")
+VAR LIfetimeSales = CALCULATE(SUM('Sales Data'[Amount]), ALL('Sales Data'))
+
+RETURN
+
+DIVIDE(LifetimeCompletedSales, [Lifetime Sales])
